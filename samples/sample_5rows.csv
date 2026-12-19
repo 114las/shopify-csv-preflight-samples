@@ -1,0 +1,6 @@
+Handle,Title,Vendor,Variant SKU,Variant Price,Image Src,Status
+cotton-tee,Cotton Tee,Studio,T-001,19.90,https://example.com/tee.jpg,draft
+cotton-tote,,Studio,T-002,24.00,https://example.com/tote.jpg,draft
+studio-mug,Studio Mug,Studio,T-001,16.50,https://example.com/mug.jpg,draft
+canvas-apron,Canvas Apron,Studio,T-003,29,50,https://example.com/apron.jpg,draft
+linen-bag,Linen Bag,Studio,T-004,12.00,example.com/bag.jpg,draft
